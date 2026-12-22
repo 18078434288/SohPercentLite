@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- modern Xposed API 不再读 meta-data：名称取 android:label，描述取 android:description -->
+    <application
+        android:label="@string/app_name"
+        android:description="@string/app_desc"
+        android:allowBackup="false" />
+
+</manifest>

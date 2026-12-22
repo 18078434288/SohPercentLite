@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电池健康度百分比（精简版）</string>
+    <string name="app_desc">参考 MeowPower 的 hook 点：把「省电与电池 → 电池保护 → 电池健康度」的健康等级替换为 SOH 百分比</string>
+</resources>
