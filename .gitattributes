@@ -1,0 +1,3 @@
+# 强制 LF：java_init.list / scope.list / module.prop 若带 CRLF，
+# 框架读入口类名时会多出 \r 导致 ClassNotFound
+* text=auto eol=lf
